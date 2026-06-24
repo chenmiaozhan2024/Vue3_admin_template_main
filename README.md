@@ -1,5 +1,4 @@
 # 硅谷甄选后台管理系统-前端源码
-## 线上地址：http://106.53.107.187:10010/
 ![image.png](https://tc-cdn.processon.com/po/699d4cae07ad417580aade06-699d4ed903b6d634b335701b)
 
 ![image.png](https://tc-cdn.processon.com/po/699d4cae07ad417580aade06-699d4f0503b6d634b3357025)

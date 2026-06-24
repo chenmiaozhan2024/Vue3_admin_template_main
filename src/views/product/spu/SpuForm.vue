@@ -74,7 +74,7 @@
         <el-table-column label="销售属性值">
           <!-- row即为当前spu已有的销售属性对象 -->
           <template v-slot="{ row }">
-            <el-tag 
+            <el-tag
               v-for="(item, $index) in row.spuSaleAttrValueList"
               :key="item.id"
               style="margin: 0px 5px"

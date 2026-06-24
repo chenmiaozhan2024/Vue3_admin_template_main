@@ -24,10 +24,9 @@ export const reqAllRoleList = (page: number, limit: number, roleName: string) =>
 // 添加或更新角色
 export const reqAddOrUpdateRole = (data: RoleData) => {
   if (data.id) {
-    console.log("data",data);
+    console.log('data', data)
     return request.put<any, any>(API.UPDATEROLE_URL, data)
   } else {
-  
     return request.post<any, any>(API.ADDROLE_URL, data)
   }
 }

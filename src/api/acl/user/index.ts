@@ -29,8 +29,6 @@ export const reqAddOrUpdateUser = (data: User) => {
     //携带参数有ID，更新
     return request.put<any, any>(API.UPDATEUSER_URL, data)
   } else {
-   
-    
     return request.post<any, any>(API.ADDUSER_URL, data)
   }
 }
